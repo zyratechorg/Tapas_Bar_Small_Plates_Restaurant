@@ -943,6 +943,106 @@
     });
   }
 
+  /* Filter chips: [data-filter-bar] toggles .is-hidden on [data-cat] items
+     inside the element its data-target points at. */
+  function initFilters() {
+    $$('[data-filter-bar]').forEach(function (bar) {
+      var grid = $(bar.getAttribute('data-target'));
+      if (!grid) return;
+      bar.addEventListener('click', function (e) {
+        var chip = e.target.closest('.filter-chip');
+        if (!chip) return;
+        var f = chip.getAttribute('data-filter');
+        $$('.filter-chip', bar).forEach(function (c) {
+          c.classList.toggle('active', c === chip);
+          c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+        });
+        $$('[data-cat]', grid).forEach(function (item) {
+          item.classList.toggle('is-hidden', f !== 'all' && item.getAttribute('data-cat') !== f);
+        });
+      });
+    });
+  }
+
+  /* Gallery lightbox: opens on any visible .gallery-item, arrows step
+     through the visible ones only. */
+  function initLightbox() {
+    var items = $$('.gallery-item');
+    if (!items.length) return;
+
+    var box = document.createElement('div');
+    box.className = 'lightbox';
+    box.setAttribute('role', 'dialog');
+    box.setAttribute('aria-modal', 'true');
+    box.setAttribute('aria-label', 'Photo viewer');
+    box.innerHTML = '<button class="lb-close" aria-label="Close"><i class="ph ph-x"></i></button>' +
+      '<button class="lb-prev" aria-label="Previous photo"><i class="ph ph-caret-left"></i></button>' +
+      '<figure><img alt=""><figcaption></figcaption></figure>' +
+      '<button class="lb-next" aria-label="Next photo"><i class="ph ph-caret-right"></i></button>';
+    document.body.appendChild(box);
+
+    var img = $('img', box), cap = $('figcaption', box), current = 0, lastFocus;
+
+    function visible() { return items.filter(function (i) { return !i.classList.contains('is-hidden'); }); }
+
+    function show(item) {
+      var src = $('img', item);
+      img.src = src.getAttribute('data-full') || src.src;
+      img.alt = src.alt;
+      cap.textContent = src.alt;
+      current = visible().indexOf(item);
+    }
+
+    function step(d) {
+      var v = visible();
+      if (!v.length) return;
+      show(v[(current + d + v.length) % v.length]);
+    }
+
+    function close() {
+      box.classList.remove('open');
+      document.body.style.overflow = '';
+      if (lastFocus) lastFocus.focus();
+    }
+
+    items.forEach(function (item) {
+      item.addEventListener('click', function () {
+        lastFocus = item;
+        show(item);
+        box.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        $('.lb-close', box).focus();
+      });
+    });
+
+    $('.lb-close', box).addEventListener('click', close);
+    $('.lb-prev', box).addEventListener('click', function () { step(-1); });
+    $('.lb-next', box).addEventListener('click', function () { step(1); });
+    box.addEventListener('click', function (e) { if (e.target === box) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (!box.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') step(-1);
+      if (e.key === 'ArrowRight') step(1);
+    });
+  }
+
+  function initNewsletter() {
+    $$('.newsletter').forEach(function (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var input = $('input', form);
+        if (!/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(input.value.trim())) {
+          toast('Please enter a valid email address', 'ph-warning-circle');
+          input.focus();
+          return;
+        }
+        form.reset();
+        toast('You\'re on the list. See you at the bar.');
+      });
+    });
+  }
+
   /* ---------------------------------------------------------------- boot */
   document.addEventListener('DOMContentLoaded', function () {
     initTheme();
@@ -963,6 +1063,9 @@
     initEventPlanner();
     initCountdown();
     initHours();
+    initFilters();
+    initLightbox();
+    initNewsletter();
     initYear();
   });
 })();

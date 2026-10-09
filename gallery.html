@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Bites &amp; Beats</title>
+  <meta name="description" content="Photos of the food, drinks, kitchen and dining rooms at Bites &amp; Beats.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/interactive.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="nav-over-dark">
+
+  <div class="scroll-progress"></div>
+  <div class="drawer-overlay"></div>
+
+  <!-- Mobile Drawer -->
+  <aside class="drawer" aria-label="Mobile navigation">
+    <div class="drawer-header">
+      <a href="index.html" class="logo">
+        <i class="ph-fill ph-martini"></i> Bites &amp; Beats
+      </a>
+      <button class="icon-btn close-drawer" aria-label="Close menu">
+        <i class="ph ph-x"></i>
+      </button>
+    </div>
+
+    <nav class="drawer-nav">
+      <a href="index.html">Home</a>
+      <a href="home2.html">Home 2</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="drawer-actions">
+      <a href="reservations.html" class="btn btn-primary"><i class="ph ph-calendar-check"></i> Reserve a Table</a>
+    </div>
+
+    <div class="drawer-toggles">
+      <button class="icon-btn theme-toggle" aria-label="Toggle theme">
+        <i class="ph ph-moon"></i>
+      </button>
+      <button class="icon-btn rtl-toggle" aria-label="Toggle text direction">
+        <i class="ph ph-arrows-left-right"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="ph-fill ph-martini"></i> Bites &amp; Beats
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="home2.html">Home 2</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" aria-label="Toggle dark mode">
+          <i class="ph ph-moon"></i>
+        </button>
+        <button class="icon-btn rtl-toggle" aria-label="Toggle text direction">
+          <i class="ph ph-arrows-left-right"></i>
+        </button>
+        <a href="reservations.html" class="btn btn-primary btn-sm">Reserve a Table</a>
+      </div>
+
+      <button class="hamburger" aria-label="Open menu">
+        <i class="ph ph-list"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================================== Page head -->
+    <section class="container page-head tight head-band" style="--head-img: url('https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?auto=format&fit=crop&q=80&w=1600');">
+      <div class="section-header animate-on-scroll">
+        <span class="eyebrow centered">Gallery</span>
+        <h1>Inside Bites &amp; Beats</h1>
+        <p>The plates, the pours, the fire and the room &mdash; a look at a night with us before you book one.</p>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Gallery</span></nav>
+      </div>
+    </section>
+
+    <!-- ================================================== Grid -->
+    <section class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="eyebrow centered">Photo gallery</span>
+        <h2>Pick a corner of the night</h2>
+        <p>Filter by what you came for, then tap any photo to see it full size.</p>
+      </div>
+
+      <div class="filter-bar animate-on-scroll" data-filter-bar data-target="#gallery-grid" role="group" aria-label="Filter photos">
+        <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-chip" data-filter="food" aria-pressed="false">Food</button>
+        <button type="button" class="filter-chip" data-filter="drinks" aria-pressed="false">Drinks</button>
+        <button type="button" class="filter-chip" data-filter="room" aria-pressed="false">The room</button>
+        <button type="button" class="filter-chip" data-filter="kitchen" aria-pressed="false">Kitchen</button>
+        <button type="button" class="filter-chip" data-filter="events" aria-pressed="false">Events</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <button type="button" class="gallery-item" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1678572823447-45fc146df43c?auto=format&fit=crop&q=80&w=700" data-full="https://images.unsplash.com/photo-1678572823447-45fc146df43c?auto=format&fit=crop&q=80&w=1600" alt="Charcuterie and cheese board for the table" loading="lazy">
+          <figcaption><small>Food</small>Charcuterie and cheese board for the table</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="room">
+          <img src="assets/images/night-dinner-peak.jpg" data-full="assets/images/night-dinner-peak.jpg" alt="The dining room at peak service" loading="lazy">
+          <figcaption><small>The room</small>The dining room at peak service</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="drinks">
+          <img src="https://images.unsplash.com/photo-1781448714111-5f5850b0f753?auto=format&fit=crop&q=80&w=700" data-full="https://images.unsplash.com/photo-1781448714111-5f5850b0f753?auto=format&fit=crop&q=80&w=1600" alt="A pitcher of red sangria" loading="lazy">
+          <figcaption><small>Drinks</small>A pitcher of red sangria</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="kitchen">
+          <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&q=80&w=700" data-full="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&q=80&w=1600" alt="A cook working the open flame" loading="lazy">
+          <figcaption><small>Kitchen</small>A cook working the open flame</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1583180527676-8dbfe98c2c87?auto=format&fit=crop&q=80&w=700" data-full="https://images.unsplash.com/photo-1583180527676-8dbfe98c2c87?auto=format&fit=crop&q=80&w=1600" alt="Charred octopus with smoked paprika" loading="lazy">
+          <figcaption><small>Food</small>Charred octopus with smoked paprika</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="room">
+          <img src="assets/images/mezzanine-seating.jpg" data-full="assets/images/mezzanine-seating.jpg" alt="Mezzanine seating above the bar" loading="lazy">
+          <figcaption><small>The room</small>Mezzanine seating above the bar</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="events">
+          <img src="assets/images/full-buyout-dj.jpg" data-full="assets/images/full-buyout-dj.jpg" alt="A DJ set during a full buyout" loading="lazy">
+          <figcaption><small>Events</small>A DJ set during a full buyout</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="drinks">
+          <img src="assets/images/night-bar-cocktails.jpg" data-full="assets/images/night-bar-cocktails.jpg" alt="Cocktails going out across the bar" loading="lazy">
+          <figcaption><small>Drinks</small>Cocktails going out across the bar</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1625943553852-781c6dd46faa?auto=format&fit=crop&q=80&w=700" data-full="https://images.unsplash.com/photo-1625943553852-781c6dd46faa?auto=format&fit=crop&q=80&w=1600" alt="Garlic prawns sizzling in a pan" loading="lazy">
+          <figcaption><small>Food</small>Garlic prawns sizzling in a pan</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="events">
+          <img src="assets/images/vault-private-dining.jpg" data-full="assets/images/vault-private-dining.jpg" alt="The Vault set for private dining" loading="lazy">
+          <figcaption><small>Events</small>The Vault set for private dining</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="kitchen">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&q=80&w=700" data-full="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&q=80&w=1600" alt="Prep for the evening service" loading="lazy">
+          <figcaption><small>Kitchen</small>Prep for the evening service</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="room">
+          <img src="assets/images/night-late-crowd.jpg" data-full="assets/images/night-late-crowd.jpg" alt="The room late at night" loading="lazy">
+          <figcaption><small>The room</small>The room late at night</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="food">
+          <img src="https://images.unsplash.com/photo-1635327173758-85badf17f995?auto=format&fit=crop&q=80&w=700" data-full="https://images.unsplash.com/photo-1635327173758-85badf17f995?auto=format&fit=crop&q=80&w=1600" alt="Basque burnt cheesecake" loading="lazy">
+          <figcaption><small>Food</small>Basque burnt cheesecake</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="drinks">
+          <img src="https://images.unsplash.com/photo-1568213816046-0ee1c42bd559?auto=format&fit=crop&q=80&w=700" data-full="https://images.unsplash.com/photo-1568213816046-0ee1c42bd559?auto=format&fit=crop&q=80&w=1600" alt="Three glasses of sherry" loading="lazy">
+          <figcaption><small>Drinks</small>Three glasses of sherry</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="kitchen">
+          <img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&q=80&w=700" data-full="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&q=80&w=1600" alt="Head chef Kenji Moreno" loading="lazy">
+          <figcaption><small>Kitchen</small>Head chef Kenji Moreno</figcaption>
+        </button>
+        <button type="button" class="gallery-item" data-cat="room">
+          <img src="assets/images/night-golden-hour.jpg" data-full="assets/images/night-golden-hour.jpg" alt="Golden hour at the bar" loading="lazy">
+          <figcaption><small>The room</small>Golden hour at the bar</figcaption>
+        </button>
+      </div>
+    </section>
+
+    <!-- ================================================== Spaces -->
+    <section class="band-dark grain">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="eyebrow centered">Three spaces</span>
+          <h2>Find your spot before you arrive</h2>
+          <p>Each part of the building has its own feel. Here is what to expect from each.</p>
+        </div>
+        <div class="grid-3 animate-on-scroll" data-stagger>
+          <article class="glass-panel space-card">
+            <div class="space-card-media"><img src="assets/images/night-bar-cocktails.jpg" alt="The marble bar" loading="lazy"></div>
+            <div class="space-card-body"><h3>The Bar</h3><p>Twelve stools in front of the fire. Walk-in only, best for two.</p><span class="space-capacity">12 seats &middot; walk-in</span></div>
+          </article>
+          <article class="glass-panel space-card">
+            <div class="space-card-media"><img src="assets/images/mezzanine-seating.jpg" alt="The mezzanine" loading="lazy"></div>
+            <div class="space-card-body"><h3>The Mezzanine</h3><p>Booths above the room with a view of the DJ. Bookable for up to six.</p><span class="space-capacity">40 seats &middot; book ahead</span></div>
+          </article>
+          <article class="glass-panel space-card">
+            <div class="space-card-media"><img src="assets/images/vault-private-dining.jpg" alt="The Vault private dining room" loading="lazy"></div>
+            <div class="space-card-body"><h3>The Vault</h3><p>Our private room in the old bank safe, with its own sound system.</p><span class="space-capacity">Up to 24 &middot; private</span></div>
+          </article>
+        </div>
+        <div class="text-center mt-6 animate-on-scroll">
+          <a href="events.html" class="btn btn-light">Plan a private event <i class="ph ph-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================== CTA -->
+    <section class="cta-band">
+      <div class="container animate-on-scroll">
+        <span class="eyebrow centered" style="color: rgba(255,255,255,0.8);">Seen enough?</span>
+        <h2>Now come and taste it</h2>
+        <p class="mb-4" style="font-size: 1.15rem;">Weekends book about a week out. Tuesday to Thursday, you can usually walk straight in.</p>
+        <a href="reservations.html" class="btn btn-light"><i class="ph ph-calendar-check"></i> Reserve a table</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================== Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo"><i class="ph-fill ph-martini"></i> Bites &amp; Beats</a>
+          <p>Spanish small plates, live fire and late sets. Seven nights a week, minus Mondays.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="menu.html">The Menu</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="events.html">Private Dining</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <ul class="footer-contact">
+            <li><i class="ph ph-map-pin"></i><span>123 Vibrant Avenue<br>Night City, NY 10001</span></li>
+            <li><i class="ph ph-phone"></i><a href="tel:+11234567890">(123) 456-7890</a></li>
+            <li><i class="ph ph-envelope-simple"></i><a href="mailto:hola@bitesandbeats.com">hola@bitesandbeats.com</a></li>
+            <li><i class="ph ph-clock"></i><span>Tue&ndash;Sun &middot; 5PM&ndash;Late</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+            <a href="#" aria-label="X"><i class="ph ph-x-logo"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Bites &amp; Beats. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

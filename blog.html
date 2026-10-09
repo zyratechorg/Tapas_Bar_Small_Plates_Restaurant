@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal | Bites &amp; Beats</title>
+  <meta name="description" content="Recipes, pairings, menu news and stories from the Bites &amp; Beats kitchen and bar.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/interactive.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="nav-over-dark">
+
+  <div class="scroll-progress"></div>
+  <div class="drawer-overlay"></div>
+
+  <!-- Mobile Drawer -->
+  <aside class="drawer" aria-label="Mobile navigation">
+    <div class="drawer-header">
+      <a href="index.html" class="logo">
+        <i class="ph-fill ph-martini"></i> Bites &amp; Beats
+      </a>
+      <button class="icon-btn close-drawer" aria-label="Close menu">
+        <i class="ph ph-x"></i>
+      </button>
+    </div>
+
+    <nav class="drawer-nav">
+      <a href="index.html">Home</a>
+      <a href="home2.html">Home 2</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="drawer-actions">
+      <a href="reservations.html" class="btn btn-primary"><i class="ph ph-calendar-check"></i> Reserve a Table</a>
+    </div>
+
+    <div class="drawer-toggles">
+      <button class="icon-btn theme-toggle" aria-label="Toggle theme">
+        <i class="ph ph-moon"></i>
+      </button>
+      <button class="icon-btn rtl-toggle" aria-label="Toggle text direction">
+        <i class="ph ph-arrows-left-right"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="ph-fill ph-martini"></i> Bites &amp; Beats
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="home2.html">Home 2</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html" class="active">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" aria-label="Toggle dark mode">
+          <i class="ph ph-moon"></i>
+        </button>
+        <button class="icon-btn rtl-toggle" aria-label="Toggle text direction">
+          <i class="ph ph-arrows-left-right"></i>
+        </button>
+        <a href="reservations.html" class="btn btn-primary btn-sm">Reserve a Table</a>
+      </div>
+
+      <button class="hamburger" aria-label="Open menu">
+        <i class="ph ph-list"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================================================== Page head -->
+    <section class="container page-head tight head-band" style="--head-img: url('https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&q=80&w=1600');">
+      <div class="section-header animate-on-scroll">
+        <span class="eyebrow centered">Journal</span>
+        <h1>The Bites &amp; Beats Journal</h1>
+        <p>Stories from the kitchen and the bar: recipes, pairings, menu news and the people who make the night.</p>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Blog</span></nav>
+      </div>
+    </section>
+
+    <!-- ================================================== Featured -->
+    <section class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="eyebrow centered">Featured story</span>
+        <h2>This month on the blog</h2>
+      </div>
+      <article class="feature-split animate-on-scroll">
+        <div class="feature-split-media">
+          <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&q=80&w=1100" alt="Our head chef in the dining room" loading="lazy">
+        </div>
+        <div class="feature-split-copy">
+          <div class="post-meta"><span class="cat">Chef's notes</span><span>Oct 02, 2026</span><span>7 min read</span></div>
+          <h2>Six years of small plates: Chef Kenji on what's next</h2>
+          <p>Our head chef on the dishes he'd never take off the menu, the ones he regrets, and the new autumn plates coming out of the fire this month.</p>
+          <div><a href="contact.html" class="btn btn-primary">Ask the chef a question <i class="ph ph-arrow-right"></i></a></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================================================== Posts -->
+    <section class="container tight-top">
+      <div class="section-header animate-on-scroll">
+        <span class="eyebrow centered">Latest stories</span>
+        <h2>Read by topic</h2>
+        <p>Filter by what you're interested in &mdash; food, drinks, the kitchen or our events.</p>
+      </div>
+
+      <div class="filter-bar animate-on-scroll" data-filter-bar data-target="#post-grid" role="group" aria-label="Filter posts">
+        <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-chip" data-filter="food" aria-pressed="false">Food</button>
+        <button type="button" class="filter-chip" data-filter="drinks" aria-pressed="false">Drinks</button>
+        <button type="button" class="filter-chip" data-filter="kitchen" aria-pressed="false">Kitchen</button>
+        <button type="button" class="filter-chip" data-filter="events" aria-pressed="false">Events</button>
+      </div>
+
+      <div class="post-grid" id="post-grid">
+        <a href="contact.html" class="post-card" data-cat="food">
+          <div class="post-card-media"><img src="https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&q=80&w=800" alt="" loading="lazy"></div>
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Food</span><span>Sep 28, 2026</span><span>5 min read</span></div>
+            <h3>How to order tapas like a regular</h3>
+            <p>Two plates each, one round at a time, and always one more croqueta than you think you need.</p>
+            <span class="read-more">Read more <i class="ph ph-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="contact.html" class="post-card" data-cat="drinks">
+          <div class="post-card-media"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=800" alt="" loading="lazy"></div>
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Drinks</span><span>Sep 14, 2026</span><span>6 min read</span></div>
+            <h3>A beginner's guide to Spanish wine</h3>
+            <p>From crisp Albari&ntilde;o to aged Rioja and dry fino sherry &mdash; what's on our list and what to eat with each.</p>
+            <span class="read-more">Read more <i class="ph ph-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="contact.html" class="post-card" data-cat="kitchen">
+          <div class="post-card-media"><img src="https://images.unsplash.com/photo-1546964124-0cce460f38ef?auto=format&fit=crop&q=80&w=800" alt="" loading="lazy"></div>
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Kitchen</span><span>Aug 30, 2026</span><span>4 min read</span></div>
+            <h3>Why we cook over oak and vine</h3>
+            <p>What live fire does to octopus, peppers and lamb that a gas range never will.</p>
+            <span class="read-more">Read more <i class="ph ph-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="contact.html" class="post-card" data-cat="events">
+          <div class="post-card-media"><img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=800" alt="" loading="lazy"></div>
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Events</span><span>Aug 12, 2026</span><span>3 min read</span></div>
+            <h3>Inside our resident DJ nights</h3>
+            <p>Who plays, when the volume goes up, and how we keep the room loud but the table talkable.</p>
+            <span class="read-more">Read more <i class="ph ph-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="contact.html" class="post-card" data-cat="food">
+          <div class="post-card-media"><img src="https://images.unsplash.com/photo-1567171466295-4afa63d45416?auto=format&fit=crop&q=80&w=800" alt="" loading="lazy"></div>
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Food</span><span>Jul 26, 2026</span><span>4 min read</span></div>
+            <h3>The story of our cheesecake</h3>
+            <p>Baked every afternoon and topped with whatever fruit is in season &mdash; this month, wild blueberries.</p>
+            <span class="read-more">Read more <i class="ph ph-arrow-right"></i></span>
+          </div>
+        </a>
+        <a href="contact.html" class="post-card" data-cat="kitchen">
+          <div class="post-card-media"><img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&q=80&w=800" alt="" loading="lazy"></div>
+          <div class="post-card-body">
+            <div class="post-meta"><span class="cat">Kitchen</span><span>Jul 08, 2026</span><span>5 min read</span></div>
+            <h3>What changes on the autumn menu</h3>
+            <p>Wild mushrooms, chestnuts and the return of the braised chorizo. Here is what's coming.</p>
+            <span class="read-more">Read more <i class="ph ph-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================================================== Newsletter -->
+    <section class="cta-band">
+      <div class="container animate-on-scroll">
+        <span class="eyebrow centered" style="color: rgba(255,255,255,0.8);">Newsletter</span>
+        <h2>New plates, first</h2>
+        <p class="mb-4" style="font-size: 1.15rem;">One email a month: menu changes, DJ line-ups and the occasional secret supper. No spam.</p>
+        <form class="newsletter" novalidate>
+          <label for="nl-email" class="sr-only" style="position:absolute;left:-9999px;">Email address</label>
+          <input id="nl-email" type="email" class="form-control" placeholder="you@example.com" required>
+          <button type="submit" class="btn btn-light">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================== Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo"><i class="ph-fill ph-martini"></i> Bites &amp; Beats</a>
+          <p>Spanish small plates, live fire and late sets. Seven nights a week, minus Mondays.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="menu.html">The Menu</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+            <li><a href="events.html">Private Dining</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <ul class="footer-contact">
+            <li><i class="ph ph-map-pin"></i><span>123 Vibrant Avenue<br>Night City, NY 10001</span></li>
+            <li><i class="ph ph-phone"></i><a href="tel:+11234567890">(123) 456-7890</a></li>
+            <li><i class="ph ph-envelope-simple"></i><a href="mailto:hola@bitesandbeats.com">hola@bitesandbeats.com</a></li>
+            <li><i class="ph ph-clock"></i><span>Tue&ndash;Sun &middot; 5PM&ndash;Late</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+            <a href="#" aria-label="TikTok"><i class="ph ph-tiktok-logo"></i></a>
+            <a href="#" aria-label="X"><i class="ph ph-x-logo"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Bites &amp; Beats. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
